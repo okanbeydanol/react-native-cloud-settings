@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<application
+      xmlns:tools="http://schemas.android.com/tools"
+      android:allowBackup="true"
+      android:backupAgent="com.cloudsettings.CloudSettingsBackupAgent"
+      android:fullBackupOnly="false"
+      android:fullBackupContent="@xml/backup_rules_lte_api_30"
+      android:dataExtractionRules="@xml/backup_rules_gte_api_31"
+      tools:replace="android:allowBackup"></application>
+</manifest>
